@@ -1,0 +1,5 @@
+.build/
+.swiftpm/
+.vscode/
+DerivedData/
+.DS_Store
