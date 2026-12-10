@@ -1,3 +1,6 @@
+> [!WARNING]
+> This project has been archived and is no longer maintained. Try [Mousecape TahoeSupport](https://github.com/AdamWawrzynkowskiGF/Mousecape-TahoeSupport/tree/TahoeSupport) instead! It already supports macOS Tahoe.
+
 # CursorForge
 
 CursorForge is a macOS 26 Tahoe cursor reverse-engineering toy. It imports a PNG and runs repeatable private-API experiments against the current cursor pipeline.
